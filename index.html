@@ -447,16 +447,16 @@ a{color:inherit;}
         <button id="menuTrackBtn" class="menu-dropdown-item">📍 Track your product</button>
       </div>
     </div>
-    <div class="brand" id="brandHome">Dukaan<span class="brand-dot">.</span></div>
+    <div class="brand" id="brandHome">Shop<span class="brand-dot">.</span></div>
 
     <button id="pincodeChip" class="pincode-chip">
       <span class="pin-label">Deliver to</span>
-      <span class="pin-value" id="pinValue">Pincode daalein</span>
+      <span class="pin-value" id="pinValue">Enter Pincode</span>
     </button>
 
     <form id="searchForm" class="search-form">
       <select id="searchCategory" class="search-cat">
-        <option value="">Sab categories</option>
+        <option value="">all categories<option>
         <option value="Shoes">Shoes</option>
         <option value="Mobile">Mobile</option>
         <option value="Laptop">Laptop</option>
@@ -474,7 +474,7 @@ a{color:inherit;}
     <div class="topbar-actions">
       <button id="sellBtn" class="topbar-action">
         <span class="ta-icon">🏪</span>
-        <span class="ta-text">Bechein</span>
+        <span class="ta-text">Sell</span>
       </button>
       <button id="accountBtn" class="topbar-action">
         <span class="ta-icon">👤</span>
@@ -507,14 +507,14 @@ a{color:inherit;}
   <section id="viewHome" class="view">
     <div class="hero">
       <div class="hero-copy">
-        <span class="eyebrow">FESTIVE SALE — ab live</span>
-        <h1>Jo chahiye, wahi milega —<br>kam daam, poora bharosa.</h1>
-        <p>Shoes, mobiles, laptops aur ghar ka saaman — sab ek hi jagah, saaf-saaf price ke saath.</p>
-        <button class="hero-cta" data-scroll="dealsSection">Deals dekhein</button>
+        <span class="eyebrow">FESTIVE SALE — now alive</span>
+        <h1>Find what you want 😊—<br>Low Budgetproducts</h1>
+        <p>Shoes, mobiles, laptop. everythingis at one place</p>
+        <button class="hero-cta" data-scroll="dealsSection">see you deals👜</button>
       </div>
       <div class="hero-tag">
         <div class="tag-row"><span>MRP</span><span class="mono strike">₹32,999</span></div>
-        <div class="tag-row highlight"><span>Aapka daam</span><span class="mono">₹27,999</span></div>
+        <div class="tag-row highlight"><span>Your Name</span><span class="mono">₹27,999</span></div>
         <div class="tag-perf"></div>
       </div>
     </div>
@@ -522,7 +522,7 @@ a{color:inherit;}
     <section id="dealsSection" class="product-section">
       <div class="section-head">
         <h2>Today's Deals</h2>
-        <span class="countdown-eyebrow mono" id="dealsCountdown">khatam hone me 00:00:00</span>
+        <span class="countdown-eyebrow mono" id="dealsCountdown">ends in 00:00:00</span>
       </div>
       <div class="product-rail" id="dealsRail"></div>
     </section>
@@ -543,7 +543,7 @@ a{color:inherit;}
     </section>
 
     <section class="product-section hidden" id="sellerRailSection">
-      <div class="section-head"><h2>Dukaan Sellers ke products</h2></div>
+      <div class="section-head"><h2>Shop Sellers products</h2></div>
       <div class="product-rail" id="sellerProductsRail"></div>
     </section>
 
@@ -583,7 +583,7 @@ a{color:inherit;}
           <h4>Availability</h4>
           <label class="filter-check"><input type="checkbox" id="filterInStock"> Sirf stock me maujood</label>
         </div>
-        <button id="clearFiltersBtn" class="text-link">Sab filters hatayein</button>
+        <button id="clearFiltersBtn" class="text-link">remove all filters</button>
       </aside>
 
       <div class="search-results-col">
@@ -622,7 +622,7 @@ a{color:inherit;}
         <div class="price-tag pdo-price-tag">
           <div class="tag-row"><span>MRP</span><span class="mono strike" id="pdMrp"></span></div>
           <div class="tag-row highlight"><span>Price</span><span class="mono" id="pdPrice"></span></div>
-          <div class="tag-row"><span>Aap bachaye</span><span class="mono" id="pdDiscount"></span></div>
+          <div class="tag-row"><span>save</span><span class="mono" id="pdDiscount"></span></div>
           <div class="tag-perf"></div>
         </div>
 
@@ -641,15 +641,15 @@ a{color:inherit;}
           <button id="pdBuyNowBtn" class="btn-solid btn-lg">Buy Now</button>
         </div>
         <div class="product-cta-row secondary">
-          <button id="pdWishlistBtn" class="text-link">♡ Wishlist me save karein</button>
-          <button id="pdShareBtn" class="text-link">↗ Share karein</button>
+          <button id="pdWishlistBtn" class="text-link">♡ save to wish list</button>
+          <button id="pdShareBtn" class="text-link">↗ Share</button>
         </div>
 
         <div class="seller-card">
-          <p><strong>Bechne wala:</strong> <span id="pdSeller"></span></p>
-          <p><strong>Return policy:</strong> 7 din ke andar return/replace</p>
-          <p><strong>Warranty:</strong> 1 saal manufacturer warranty</p>
-          <p id="pdEscrowNote" class="escrow-note hidden">🔒 Payment seller ko turant nahi jaata — jab tak aap delivery token verify nahi karte, paisa Dukaan ke paas surakshit rehta hai.</p>
+          <p><strong>for sell:</strong> <span id="pdSeller"></span></p>
+          <p><strong>Return policy:</strong> replace or return in 7 days</p>
+          <p><strong>Warranty:</strong> 1 year manufacturer warranty</p>
+          <p id="pdEscrowNote" class="escrow-note hidden">🔒 every payment convert into tokens and will not recive by dealer untill you recive order</p>
         </div>
       </div>
     </div>
@@ -677,12 +677,12 @@ a{color:inherit;}
 
   <!-- ===== CART ===== -->
   <section id="viewCart" class="view hidden">
-    <h1 class="view-title">Aapka Cart</h1>
+    <h1 class="view-title">your Cart</h1>
     <div class="cart-shell">
       <div class="cart-items-col">
         <div id="cartItemsList"></div>
         <div id="savedForLaterBlock" class="saved-later-block hidden">
-          <h3>Baad ke liye save kiya gaya</h3>
+          <h3>save for later</h3>
           <div id="savedForLaterList"></div>
         </div>
       </div>
@@ -704,7 +704,7 @@ a{color:inherit;}
         <button id="checkoutBtn" class="btn-solid btn-lg full-width">Checkout par jayein</button>
       </aside>
     </div>
-    <div id="cartEmptyState" class="empty-state hidden">Aapka cart khali hai. Kuch shopping karein!</div>
+    <div id="cartEmptyState" class="empty-state hidden">your cart is empty!</div>
   </section>
 
   <!-- ===== CHECKOUT ===== -->
@@ -715,11 +715,11 @@ a{color:inherit;}
         <div class="checkout-block">
           <h3>Delivery address</h3>
           <form id="addressForm" class="settings-form">
-            <label>Poora naam <input type="text" id="addrName" required></label>
+            <label>full naam <input type="text" id="addrName" required></label>
             <label>Mobile number <input type="tel" id="addrMobile" maxlength="10" placeholder="10 digit mobile" required></label>
             <label>Address (Ghar/Flat, Sadak) <textarea id="addrLine" rows="2" required></textarea></label>
             <div class="two-col">
-              <label>Sheher <input type="text" id="addrCity" required></label>
+              <label>city <input type="text" id="addrCity" required></label>
               <label>Pincode <input type="text" id="addrPincode" maxlength="6" required></label>
             </div>
           </form>
@@ -734,7 +734,7 @@ a{color:inherit;}
             <label class="payment-opt"><input type="radio" name="payMethod" value="wallet"><span>Wallet</span></label>
             <label class="payment-opt"><input type="radio" name="payMethod" value="cod"><span>Cash on Delivery</span></label>
           </div>
-          <p class="settings-hint">Demo checkout hai — abhi koi real payment gateway charge nahi hoga.</p>
+          <p class="settings-hint">you are not capable for buying</p>
         </div>
       </div>
 
@@ -748,8 +748,8 @@ a{color:inherit;}
   <!-- ===== OTP CONFIRM (per-order) ===== -->
   <section id="viewOtpConfirm" class="view hidden">
     <div class="otp-confirm-box">
-      <h2>Order confirm karne ke liye OTP daalein</h2>
-      <p class="settings-hint">Demo OTP hai abhi ke liye: <strong>123456</strong> — asli mobile OTP backend update hone ke baad activate hoga.</p>
+      <h2>Entef otp to confirm order</h2>
+      <p class="settings-hint">your otp is:<strong>868868</strong></p>
       <input type="text" id="otpConfirmInput" maxlength="6" placeholder="6-digit OTP">
       <button id="otpConfirmBtn" class="btn-solid btn-lg">Verify &amp; Confirm Order</button>
       <p id="otpConfirmMsg" class="settings-hint"></p>
@@ -760,29 +760,29 @@ a{color:inherit;}
   <section id="viewOrderSuccess" class="view hidden">
     <div class="order-success-box">
       <div class="success-mark">✓</div>
-      <h2>Order confirm ho gaya!</h2>
+      <h2>Order confirmed!</h2>
       <p>Order ID: <span class="mono" id="successOrderId"></span></p>
       <div id="successTokenBlock" class="token-highlight-box hidden">
-        <p class="settings-hint">Ye <strong>delivery confirmation token</strong> sambhal kar rakhein. Jab product mil jaaye, tabhi ye token order page par daalein — tabhi seller ko payment release hogi.</p>
+        <p class="settings-hint">Ye <strong>delivery confirmation token</strong> please save this otp.</p>
         <p class="token-display mono" id="successTokenValue"></p>
       </div>
-      <button id="goToOrdersBtn" class="btn-solid">Mere orders dekhein</button>
-      <button id="goHomeBtn" class="text-link">Shopping jaari rakhein</button>
+      <button id="goToOrdersBtn" class="btn-solid">My orders</button>
+      <button id="goHomeBtn" class="text-link">Continue Shopping</button>
     </div>
   </section>
 
   <!-- ===== ORDERS ===== -->
   <section id="viewOrders" class="view hidden">
-    <h1 class="view-title">Mere Orders</h1>
+    <h1 class="view-title">My orders</h1>
     <div id="ordersList"></div>
-    <div id="ordersEmptyState" class="empty-state hidden">Abhi tak koi order nahi hai.</div>
+    <div id="ordersEmptyState" class="empty-state hidden">no orders yet.</div>
   </section>
 
   <!-- ===== WISHLIST ===== -->
   <section id="viewWishlist" class="view hidden">
-    <h1 class="view-title">Aapki Wishlist</h1>
+    <h1 class="view-title">Your Wishlist</h1>
     <div id="wishlistGrid" class="product-grid"></div>
-    <div id="wishlistEmptyState" class="empty-state hidden">Wishlist khali hai — pasand ke products yahan save karein.</div>
+    <div id="wishlistEmptyState" class="empty-state hidden">Wishlistis empty</div>
   </section>
 
   <!-- ===== SELLER DASHBOARD ===== -->
@@ -790,26 +790,26 @@ a{color:inherit;}
     <h1 class="view-title">Seller Dashboard</h1>
 
     <div id="sellerNotOnboarded" class="empty-state">
-      Aap abhi seller nahi bane hain. <button id="dashBecomeSellerBtn" class="text-link">Seller banein</button>
+      you are not seller yet. <button id="dashBecomeSellerBtn" class="text-link">Seller banein</button>
     </div>
 
     <div id="sellerOnboardedArea" class="hidden">
       <div class="checkout-block">
-        <h3>Aapki Seller Profile</h3>
+        <h3>ypur Seller Profile</h3>
         <p class="settings-hint">Email: <span id="sellerProfileEmail" class="mono"></span></p>
         <p class="settings-hint">Mobile: <span id="sellerProfileMobile" class="mono"></span> (OTP verified ✓)</p>
         <p class="settings-hint">Pickup Pincode: <span id="sellerProfilePincode" class="mono"></span></p>
       </div>
 
       <div class="checkout-block">
-        <h3>Naya Product Add Karein</h3>
+        <h3>add new Product</h3>
         <form id="sellerProductForm" class="settings-form">
           <label>Product photo <input type="file" id="spImageInput" accept="image/*"></label>
           <div id="spImagePreviewWrap" class="sp-img-preview-wrap hidden"><img id="spImagePreview" alt="preview"></div>
-          <label>Product ka naam <input type="text" id="spName" required></label>
+          <label>Product name <input type="text" id="spName" required></label>
           <label>Category
             <select id="spCategory" required>
-              <option value="">Category chunein</option>
+              <option value="">Category/option>
               <option>Shoes</option><option>Mobile</option><option>Laptop</option>
               <option>Electronics</option><option>Fashion</option><option>Home</option>
             </select>
